@@ -1,10 +1,5 @@
 # 🌕 Kinect Run – Endless Runner | Trung Thu Edition
 
-\<p align="center">   \<strong>An immersive motion-controlled endless runner game powered by Microsoft Kinect and Unity.\</strong> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Unity-6000.0.55f1-black?logo=unity](https://img.shields.io/badge/Unity-6000.0.55f1-black?logo=unity)" alt="Unity"/>   \<img src="[https://img.shields.io/badge/Language-C%23-239120?logo=csharp](https://img.shields.io/badge/Language-C%23-239120?logo=csharp)" alt="C#"/>   \<img src="[https://img.shields.io/badge/Platform-Windows-blue?logo=windows](https://img.shields.io/badge/Platform-Windows-blue?logo=windows)" alt="Windows"/>   \<img src="[https://img.shields.io/badge/Input-Microsoft%20Kinect-purple](https://img.shields.io/badge/Input-Microsoft%20Kinect-purple)" alt="Kinect"/>   \<img src="[https://img.shields.io/badge/Render%20Pipeline-URP-green](https://img.shields.io/badge/Render%20Pipeline-URP-green)" alt="URP"/> \</p>
-
----
 
 ## 📖 Overview
 
